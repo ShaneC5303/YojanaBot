@@ -9,7 +9,7 @@ A full-stack web application that helps rural Indian citizens discover governmen
 
 ---
 
-## ✨ Features
+##  Features
 
 - 🔍 **Scheme Finder** – Filter schemes by category, income, gender, and state
 - 💬 **YojanaBot Chat** – Keyword-based chatbot answering common scheme questions
@@ -20,7 +20,7 @@ A full-stack web application that helps rural Indian citizens discover governmen
 
 ---
 
-## 🗂️ Project Structure
+##  Project Structure
 
 ```
 yojanabot/
@@ -47,7 +47,7 @@ yojanabot/
 
 ---
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### Prerequisites
 
@@ -171,7 +171,7 @@ curl "http://localhost:5000/api/schemes?category=health&income=low"
 
 ---
 
-## 🌐 Deployment
+##  Deployment
 
 ### Deploy to Render (free tier)
 
@@ -211,7 +211,7 @@ Then run `vercel deploy`.
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 | Layer | Technology |
 |-------|-----------|
@@ -223,7 +223,7 @@ Then run `vercel deploy`.
 
 ---
 
-## 🔮 Roadmap
+##  Roadmap
 
 - [ ] Connect to a real database (MongoDB / PostgreSQL)
 - [ ] Add user authentication (save profile, get personalised results)
@@ -234,7 +234,7 @@ Then run `vercel deploy`.
 
 ---
 
-## 🤝 Contributing
+##  Contributing
 
 1. Fork the repository
 2. Create your feature branch: `git checkout -b feature/add-new-scheme`
